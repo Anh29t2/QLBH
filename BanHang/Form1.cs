@@ -76,5 +76,19 @@ namespace BanHang
             frm.Text = "Danh mục thành phố";
             frm.ShowDialog();
         }
+
+        private void danhMụcKháchHàngToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            Form frm = new Form6();
+            frm.Text = "Danh mục khách hàng";
+            frm.ShowDialog();
+        }
+
+        private void danhMụcNhânViênToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            Form frm = new Form8();
+            frm.Text = "Danh mục nhân viên";
+            frm.ShowDialog();
+        }
     }
 }

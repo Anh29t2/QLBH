@@ -50,11 +50,11 @@
             // 
             this.dgvDanhMuc.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvDanhMuc.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvDanhMuc.Location = new System.Drawing.Point(97, 123);
+            this.dgvDanhMuc.Location = new System.Drawing.Point(12, 123);
             this.dgvDanhMuc.Name = "dgvDanhMuc";
             this.dgvDanhMuc.RowHeadersWidth = 51;
             this.dgvDanhMuc.RowTemplate.Height = 24;
-            this.dgvDanhMuc.Size = new System.Drawing.Size(607, 225);
+            this.dgvDanhMuc.Size = new System.Drawing.Size(776, 225);
             this.dgvDanhMuc.TabIndex = 1;
             // 
             // btnTroVe
