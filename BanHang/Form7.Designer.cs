@@ -114,15 +114,17 @@
             this.btnSua.TabIndex = 12;
             this.btnSua.Text = "Sửa";
             this.btnSua.UseVisualStyleBackColor = true;
+            this.btnSua.Click += new System.EventHandler(this.btnSua_Click);
             // 
             // btnTroVe
             // 
-            this.btnTroVe.Location = new System.Drawing.Point(636, 480);
+            this.btnTroVe.Location = new System.Drawing.Point(649, 480);
             this.btnTroVe.Name = "btnTroVe";
             this.btnTroVe.Size = new System.Drawing.Size(92, 38);
             this.btnTroVe.TabIndex = 13;
             this.btnTroVe.Text = "Trở Về";
             this.btnTroVe.UseVisualStyleBackColor = true;
+            this.btnTroVe.Click += new System.EventHandler(this.btnTroVe_Click);
             // 
             // btnXoa
             // 
@@ -132,6 +134,7 @@
             this.btnXoa.TabIndex = 14;
             this.btnXoa.Text = "Xóa";
             this.btnXoa.UseVisualStyleBackColor = true;
+            this.btnXoa.Click += new System.EventHandler(this.btnXoa_Click);
             // 
             // btnReload
             // 
@@ -141,6 +144,7 @@
             this.btnReload.TabIndex = 15;
             this.btnReload.Text = "Reload";
             this.btnReload.UseVisualStyleBackColor = true;
+            this.btnReload.Click += new System.EventHandler(this.btnReload_Click);
             // 
             // btnTK
             // 
@@ -150,6 +154,7 @@
             this.btnTK.TabIndex = 16;
             this.btnTK.Text = "Tìm Kiếm ";
             this.btnTK.UseVisualStyleBackColor = true;
+            this.btnTK.Click += new System.EventHandler(this.btnTK_Click);
             // 
             // dgvThanhPho
             // 
@@ -161,6 +166,7 @@
             this.dgvThanhPho.RowTemplate.Height = 24;
             this.dgvThanhPho.Size = new System.Drawing.Size(1077, 235);
             this.dgvThanhPho.TabIndex = 10;
+            this.dgvThanhPho.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvThanhPho_CellClick);
             // 
             // label1
             // 
