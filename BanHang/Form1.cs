@@ -90,5 +90,12 @@ namespace BanHang
             frm.Text = "Danh mục nhân viên";
             frm.ShowDialog();
         }
+
+        private void danhMụcSảnPhẩmToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            Form frm = new Form9();
+            frm.Text = "Danh mục sản phẩm";
+            frm.ShowDialog();
+        }
     }
 }

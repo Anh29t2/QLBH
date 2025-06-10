@@ -269,6 +269,7 @@
             this.danhMụcSảnPhẩmToolStripMenuItem1.Name = "danhMụcSảnPhẩmToolStripMenuItem1";
             this.danhMụcSảnPhẩmToolStripMenuItem1.Size = new System.Drawing.Size(267, 26);
             this.danhMụcSảnPhẩmToolStripMenuItem1.Text = "Danh mục sản phẩm";
+            this.danhMụcSảnPhẩmToolStripMenuItem1.Click += new System.EventHandler(this.danhMụcSảnPhẩmToolStripMenuItem1_Click);
             // 
             // danhMụcHóaĐơnToolStripMenuItem1
             // 
