@@ -93,6 +93,11 @@ namespace BanHang
 
         private void danhMụcSảnPhẩmToolStripMenuItem1_Click(object sender, EventArgs e)
         {
+            
+        }
+
+        private void danhMụcHóaĐơnToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
             Form frm = new Form9();
             frm.Text = "Danh mục sản phẩm";
             frm.ShowDialog();
