@@ -34,13 +34,8 @@ namespace BanHang
                 MessageBox.Show("Đăng nhập thành công!");
                 this.Hide(); // Ẩn form đăng nhập
                 Form frm = new Form1();
-                frm.ShowDialog();
-                this.Close(); // Đóng form đăng nhập sau khi đăng nhập thành công   
-            }
-            else
-            {
-                MessageBox.Show("Tài khoản hoặc mật khẩu không đúng!");
-                txtTK.Focus();
+                frm.Show(); // Sử dụng Show thay vì ShowDialog
+                            // Không gọi this.Close() ở đây
             }
         }
 
@@ -55,6 +50,11 @@ namespace BanHang
             {
                 txtTK.Focus();
             }
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

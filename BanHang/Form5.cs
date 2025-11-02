@@ -13,7 +13,7 @@ namespace BanHang
 {
     public partial class Form5 : Form
     {
-        string strConnection = "Data Source=QUANG\\SQLEXPRESS;Initial Catalog=QL_BH;Integrated Security=True";
+        string strConnection = "Data Source=LAPTOP-B8FUS925;Initial Catalog=QL_BH;Integrated Security=True";
         SqlConnection conn = null;
         SqlDataAdapter daTable = null;
         DataTable dtTable = null;
@@ -224,6 +224,10 @@ namespace BanHang
             }
         }
 
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 

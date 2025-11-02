@@ -33,6 +33,10 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
@@ -57,6 +61,18 @@
     </Compile>
     <Compile Include="Form10.Designer.cs">
       <DependentUpon>Form10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form11.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form11.Designer.cs">
+      <DependentUpon>Form11.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form12.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form12.Designer.cs">
+      <DependentUpon>Form12.cs</DependentUpon>
     </Compile>
     <Compile Include="Form2.cs">
       <SubType>Form</SubType>
@@ -108,6 +124,12 @@
     <EmbeddedResource Include="Form10.resx">
       <DependentUpon>Form10.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Form11.resx">
+      <DependentUpon>Form11.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form12.resx">
+      <DependentUpon>Form12.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Form2.resx">
       <DependentUpon>Form2.cs</DependentUpon>
     </EmbeddedResource>
@@ -131,17 +153,19 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-    </Compile>
+    <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
     </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
     <Compile Include="Properties\Settings.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Settings.settings</DependentUpon>
@@ -150,6 +174,81 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\green-add-button-12023.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit-pencil-black-outline-28047.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\trash-can-10417.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search-2911.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-back-3783.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reboot-restart-yellow-circle-round-arrow-24690.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user-3296.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\key-6298.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sign-in-3302.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\red-circle-logout-arrow-20586.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\excel-4954 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pdf-3385.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Quan-ly-chi-phi-ban-hang-1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Online Review.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ecommerce_3957622.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ecommerce_3957622 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\flat-4732.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user-group-296.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\skills-8818.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\skills-8818 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delivery-box-11395.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bill-8854.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delivery-truck-5245.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ecommerce_3957622 %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ban hang.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -38,10 +38,11 @@
             // lblDanhMuc
             // 
             this.lblDanhMuc.AutoSize = true;
-            this.lblDanhMuc.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.lblDanhMuc.Location = new System.Drawing.Point(275, 42);
+            this.lblDanhMuc.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
+            this.lblDanhMuc.Location = new System.Drawing.Point(223, 42);
+            this.lblDanhMuc.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblDanhMuc.Name = "lblDanhMuc";
-            this.lblDanhMuc.Size = new System.Drawing.Size(256, 29);
+            this.lblDanhMuc.Size = new System.Drawing.Size(215, 25);
             this.lblDanhMuc.TabIndex = 0;
             this.lblDanhMuc.Text = "Danh Mục Khách Hàng";
             this.lblDanhMuc.Click += new System.EventHandler(this.lblDanhMuc_Click);
@@ -50,19 +51,21 @@
             // 
             this.dgvDanhMuc.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvDanhMuc.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvDanhMuc.Location = new System.Drawing.Point(12, 123);
+            this.dgvDanhMuc.Location = new System.Drawing.Point(9, 100);
+            this.dgvDanhMuc.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.dgvDanhMuc.Name = "dgvDanhMuc";
             this.dgvDanhMuc.RowHeadersWidth = 51;
             this.dgvDanhMuc.RowTemplate.Height = 24;
-            this.dgvDanhMuc.Size = new System.Drawing.Size(776, 225);
+            this.dgvDanhMuc.Size = new System.Drawing.Size(643, 183);
             this.dgvDanhMuc.TabIndex = 1;
             // 
             // btnTroVe
             // 
             this.btnTroVe.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(163)));
-            this.btnTroVe.Location = new System.Drawing.Point(346, 380);
+            this.btnTroVe.Location = new System.Drawing.Point(299, 335);
+            this.btnTroVe.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnTroVe.Name = "btnTroVe";
-            this.btnTroVe.Size = new System.Drawing.Size(87, 32);
+            this.btnTroVe.Size = new System.Drawing.Size(65, 26);
             this.btnTroVe.TabIndex = 2;
             this.btnTroVe.Text = "Trở Về";
             this.btnTroVe.UseVisualStyleBackColor = true;
@@ -70,12 +73,13 @@
             // 
             // Form4
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(663, 409);
             this.Controls.Add(this.btnTroVe);
             this.Controls.Add(this.dgvDanhMuc);
             this.Controls.Add(this.lblDanhMuc);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "Form4";
             this.Text = "Form4";
             this.Load += new System.EventHandler(this.Form4_Load);

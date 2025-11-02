@@ -74,33 +74,53 @@ namespace BanHang
         {
             Form frm = new Form5();
             frm.Text = "Danh mục thành phố";
-            frm.ShowDialog();
+            frm.Show();
+            this.Hide(); // Ẩn form chính sau khi mở form danh mục thành phố
         }
 
         private void danhMụcKháchHàngToolStripMenuItem1_Click(object sender, EventArgs e)
         {
             Form frm = new Form6();
             frm.Text = "Danh mục khách hàng";
-            frm.ShowDialog();
+            frm.Show();
+            this.Hide(); // Ẩn form chính sau khi mở form danh mục khách hàng
         }
 
         private void danhMụcNhânViênToolStripMenuItem1_Click(object sender, EventArgs e)
         {
             Form frm = new Form8();
             frm.Text = "Danh mục nhân viên";
-            frm.ShowDialog();
+            frm.Show();
+            this.Hide(); // Ẩn form chính sau khi mở form danh mục nhân viên
         }
 
         private void danhMụcSảnPhẩmToolStripMenuItem1_Click(object sender, EventArgs e)
         {
-            
+            Form frm = new Form10();
+            frm.Text = "Danh mục sản phẩm";
+            frm.Show();
+            this.Hide(); // Ẩn form chính sau khi mở form danh mục sản phẩm
         }
 
         private void danhMụcHóaĐơnToolStripMenuItem1_Click(object sender, EventArgs e)
         {
             Form frm = new Form9();
-            frm.Text = "Danh mục sản phẩm";
-            frm.ShowDialog();
+            frm.Text = "Danh mục hóa đơn";
+            frm.Show();
+            this.Hide(); // Ẩn form chính sau khi mở form danh mục hóa đơn  
+        }
+
+        private void danhMụcChiTiếtHóaĐơnToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            Form form = new Form12();
+            form.Text = "Danh mục nhà cung cấp";
+            form.Show();
+            this.Hide(); // Ẩn form chính sau khi mở form danh mục chi tiết hóa đơn
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
